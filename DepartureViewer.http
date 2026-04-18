@@ -1,0 +1,11 @@
+@DepartureViewer_HostAddress = http://localhost:5150
+
+GET {{DepartureViewer_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{DepartureViewer_HostAddress}}/departures/
+Accept: application/json
+
+###
